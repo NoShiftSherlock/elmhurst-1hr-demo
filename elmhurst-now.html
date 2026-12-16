@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Elmhurst Now | 1-hour delivery concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="assets/e.png" />
+</head>
+<body>
+<div class="announce"><span class="bolt">⚡</span> <b>New: delivery in about an hour</b>, from a Gopuff near you. <a href="elmhurst-now.html">Check your address</a></div>
+<header class="header light">
+  <nav class="nav">
+    <div class="nav-links">
+      <a href="index.html#shop">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Find Us</a>
+      <a href="#">Recipes</a>
+      <a href="#">Subscribe &amp; Save</a>
+      <a href="elmhurst-now.html" class="now-link">⚡ Elmhurst Now</a>
+    </div>
+    <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="Elmhurst 1925" /></a>
+    <div class="nav-right">
+      <a class="hide-sm" href="#">Login</a>
+      <a href="checkout.html" class="cart-pill" onclick="event.preventDefault();openCart()">Cart <span class="cart-count" id="cartCount">2</span></a>
+    </div>
+  </nav>
+</header>
+
+<section class="now-hero">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Elmhurst Now</div>
+      <h1>Elmhurst, in about an hour.</h1>
+      <div class="facts">
+        <div><span class="k">Speed</span> About an hour to your door</div>
+        <div><span class="k">Size</span> Single 32oz cartons, no pack needed</div>
+        <div><span class="k">From</span> A Gopuff near you</div>
+        <div><span class="k">Where</span> 133 cities, including New York, Philadelphia, Chicago, Atlanta, Dallas and Miami</div>
+      </div>
+      <div class="retailer-chips" style="margin-top:26px"><span class="chip"><img class="logo" src="assets/gopuff-icon.png" alt="" /> Gopuff</span><span class="delivery-badge"><span class="bolt">⚡</span> About 1 hour</span></div>
+    </div>
+    <div class="now-visual"><img src="assets/maple-life1.jpg" alt="Maple Walnut Barista Edition next to a latte" /></div>
+  </div>
+</section>
+<div class="now-addrbar"><div class="wrap inner">
+  <span class="lbl">Deliver to</span>
+  <div class="field"><span aria-hidden="true">📍</span><input id="nowAddr" aria-label="Delivery address" type="text" placeholder="Brooklyn, NY 11238" /><button class="btn btn-dark" onclick="nowCheck()">Check</button></div>
+  <span class="now-addr-state" id="nowAddrState"><span>✓</span> Sample result: Brooklyn, NY 11238</span>
+</div></div>
+<section class="now-section"><div class="wrap">
+  <div class="now-gridwrap show" id="nowGridWrap">
+    <div class="now-grid" id="nowGrid"></div>
+    <div class="now-disclaimer">Based on Gopuff stock on December 16, 2026. Carton prices are Elmhurst's 2-pack price divided by two, shown as an example.</div>
+  </div>
+</div></section>
+<section class="how"><div class="wrap">
+  <h2 class="center">What stays the same for Elmhurst</h2>
+  <div class="steps now-steps-3">
+    <div class="step"><h3>Your Shopify, your order</h3><p>The order and the customer record stay in Elmhurst's Shopify, like any other sale.</p></div>
+    <div class="step"><h3>No new operations</h3><p>Nothing changes in your warehouse. Gopuff picks, packs and delivers from stock it already has.</p></div>
+    <div class="step"><h3>Packs still ship</h3><p>2-packs, 6-packs and subscriptions keep shipping the way they do today.</p></div>
+  </div>
+</div></section>
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div><div class="colhead">Shop</div><ul><li><a href="index.html#shop">Shop All</a></li><li><a href="#">New Arrivals</a></li><li><a href="#">Store Locator</a></li><li><a href="#">Subscribe &amp; Save</a></li><li><a href="#">Wholesale</a></li></ul></div>
+      <div><div class="colhead">About Elmhurst</div><ul><li><a href="#">Our Story</a></li><li><a href="#">Blog</a></li><li><a href="#">Recipes</a></li><li><a href="#">FAQ</a></li><li><a href="#">Press</a></li></ul></div>
+      <div><div class="colhead">Help</div><ul><li><a href="#">Contact Us</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Return Policy</a></li></ul></div>
+      <div><div class="colhead">1-Hour Delivery</div><ul><li><a href="elmhurst-now.html">Check your address</a></li><li><a href="index.html#how">How it works</a></li></ul></div>
+      <div class="updates"><div class="colhead">Get more of the good stuff</div><div class="subscribe"><input placeholder="Email address" aria-label="Email address" /><button aria-label="Subscribe">›</button></div></div>
+    </div>
+    <div class="base"><span>Concept mockup for Elmhurst 1925. Not a live store.</span><span>1-hour delivery by Vesper Commerce, fulfilled by Gopuff</span></div>
+  </div>
+</footer>
+<div class="demo-ribbon"><span class="bolt">⚡</span> Vesper Commerce demo · 1-hour delivery concept</div>
+<script src="app.js"></script>
+</body>
+</html>
